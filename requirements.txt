@@ -1,0 +1,77 @@
+# ==========================================================
+# FruitSense AI - Requirements
+# Python Version: 3.10.x
+# ==========================================================
+
+# ==========================
+# Backend
+# ==========================
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.6.1
+sqlalchemy==2.0.36
+alembic==1.14.1
+python-dotenv==1.0.1
+python-multipart==0.0.20
+aiofiles==24.1.0
+httpx==0.28.1
+requests==2.32.3
+websockets==14.1
+
+# ==========================
+# Frontend
+# ==========================
+streamlit==1.40.2
+pillow==10.4.0
+plotly==5.24.1
+
+# ==========================
+# Data Science
+# ==========================
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.5.1
+matplotlib==3.9.4
+
+# ==========================
+# Deep Learning
+# ==========================
+torch==2.5.1
+torchvision==0.20.1
+ultralytics==8.3.40
+opencv-python==4.10.0.84
+
+# ==========================
+# LLM
+# ==========================
+google-genai==1.0.0
+langchain==0.3.13
+langchain-core==0.3.28
+langchain-google-genai==2.0.7
+langgraph==0.2.67
+
+# ==========================
+# RAG
+# ==========================
+chromadb==0.5.23
+sentence-transformers==3.3.1
+faiss-cpu==1.9.0
+
+# ==========================
+# Reporting
+# ==========================
+markdown==3.7
+jinja2==3.1.4
+
+reportlab==4.2.4
+
+# ==========================
+# Utilities
+# ==========================
+PyYAML==6.0.2
+tqdm==4.67.1
+psutil==6.1.0
+rich==13.9.4
+python-json-logger==2.0.7

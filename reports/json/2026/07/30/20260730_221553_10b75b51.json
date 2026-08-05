@@ -1,0 +1,26 @@
+{
+  "id": "20260730_221553_10b75b51",
+  "title": "Unknown Analysis Report",
+  "content": {
+    "fruit_name": "unknown",
+    "message": "Analysis data not available"
+  },
+  "format": "json",
+  "created_at": "2026-07-30 22:15:53.902721",
+  "updated_at": "2026-07-30 22:15:53.902721",
+  "version": "1.0.0",
+  "metadata": {
+    "fruit_name": "unknown",
+    "include_explanations": true,
+    "include_visualizations": true,
+    "generated_by": "FruitSense AI",
+    "request_id": "040c4870-79c2-4dbe-8826-783e28804b7a",
+    "generated_at": "2026-07-30T22:15:53.902721",
+    "content_size": 67,
+    "format_version": "1.0.0",
+    "generator": "FruitSense AI"
+  },
+  "size_bytes": 67,
+  "checksum": "8bc8122ed34e204e9ed1c9a19c67c84b",
+  "archived": false
+}

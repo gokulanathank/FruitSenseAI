@@ -1,0 +1,26 @@
+{
+  "id": "20260725_104732_0b2e4a9d",
+  "title": "Apple Analysis Report",
+  "content": {
+    "fruit_name": "apple",
+    "message": "Analysis data not available"
+  },
+  "format": "json",
+  "created_at": "2026-07-25 10:47:32.755288",
+  "updated_at": "2026-07-25 10:47:32.755288",
+  "version": "1.0.0",
+  "metadata": {
+    "fruit_name": "apple",
+    "include_explanations": true,
+    "include_visualizations": true,
+    "generated_by": "FruitSense AI",
+    "request_id": "1eb9f627-27bf-4dd7-a7b6-2d09b77caa22",
+    "generated_at": "2026-07-25T10:47:32.755288",
+    "content_size": 65,
+    "format_version": "1.0.0",
+    "generator": "FruitSense AI"
+  },
+  "size_bytes": 65,
+  "checksum": "a74292dece4eae762b2f3636555091cf",
+  "archived": false
+}

@@ -1,0 +1,40 @@
+{
+  "20260725_104732_0b2e4a9d": {
+    "id": "20260725_104732_0b2e4a9d",
+    "title": "Apple Analysis Report",
+    "format": "json",
+    "created_at": "2026-07-25T10:47:32.755288",
+    "size_bytes": 65,
+    "metadata": {
+      "fruit_name": "apple",
+      "include_explanations": true,
+      "include_visualizations": true,
+      "generated_by": "FruitSense AI",
+      "request_id": "1eb9f627-27bf-4dd7-a7b6-2d09b77caa22",
+      "generated_at": "2026-07-25T10:47:32.755288",
+      "content_size": 65,
+      "format_version": "1.0.0",
+      "generator": "FruitSense AI"
+    },
+    "archived": false
+  },
+  "20260730_221553_10b75b51": {
+    "id": "20260730_221553_10b75b51",
+    "title": "Unknown Analysis Report",
+    "format": "json",
+    "created_at": "2026-07-30T22:15:53.902721",
+    "size_bytes": 67,
+    "metadata": {
+      "fruit_name": "unknown",
+      "include_explanations": true,
+      "include_visualizations": true,
+      "generated_by": "FruitSense AI",
+      "request_id": "040c4870-79c2-4dbe-8826-783e28804b7a",
+      "generated_at": "2026-07-30T22:15:53.902721",
+      "content_size": 67,
+      "format_version": "1.0.0",
+      "generator": "FruitSense AI"
+    },
+    "archived": false
+  }
+}
